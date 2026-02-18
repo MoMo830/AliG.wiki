@@ -10,15 +10,18 @@ Welcome to the official documentation for the ALIG Project. This wiki provides t
 
 ### 2. Configuration & Calibration
 * [Settings Guide](Settings) - Configuring machine limits and UI preferences.
-<!-- * [Laser Calibration](Calibration-Guide) - Detailed procedures for Latency and Power scaling tests.
+<!-- * [Laser Calibration](Calibration-Guide) - Detailed procedures for Latency and Power scaling tests.-->
+
 
 ### 3. Technical Reference
+* * [G-Code Export](Gcode-Export) - Trajectory logic and command reference.
+<!-- 
 * [G-Code Parser](G-Code-Parser) - Supported G-Code commands and simulation fidelity.
 * [Project Assets](Assets-Management) - Understanding how thumbnails and logs are stored.
 
 ### 4. Community & Support
 * [Localization (i18n)](Localization) - How to switch languages or contribute translations.
 * [Troubleshooting](Troubleshooting) - Common issues and Mach4 integration tips. 
-
+-->
 ---
 *Document version: 0.9782b*
