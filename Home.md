@@ -6,9 +6,9 @@ Welcome to the official documentation for the ALIG Project. This wiki provides t
 
 ### 1. Getting Started
 * [Installation & Setup](Installation) - Requirements and standalone execution.
-<!-- * [UI Navigation](User-Interface) - Overview of the Dashboard and Workflow.
+<!-- * [UI Navigation](User-Interface) - Overview of the Dashboard and Workflow.-->
 
-### 2. Configuration & Calibration-->
+### 2. Configuration & Calibration
 * [Settings Guide](Settings) - Configuring machine limits and UI preferences.
 <!-- * [Laser Calibration](Calibration-Guide) - Detailed procedures for Latency and Power scaling tests.
 
@@ -18,7 +18,7 @@ Welcome to the official documentation for the ALIG Project. This wiki provides t
 
 ### 4. Community & Support
 * [Localization (i18n)](Localization) - How to switch languages or contribute translations.
-* [Troubleshooting](Troubleshooting) - Common issues and Mach4 integration tips. -->
+* [Troubleshooting](Troubleshooting) - Common issues and Mach4 integration tips. 
 
 ---
 *Document version: 0.9782b*
