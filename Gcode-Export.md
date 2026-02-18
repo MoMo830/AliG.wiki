@@ -22,5 +22,9 @@ The following table summarizes the initialization and operational commands embed
 * **Extension**: Files are exported with the `.nc` extension by default.
 * **Compatibility**: Optimized for Mach4 (Analog M67) and GRBL (PWM S-commands).
 
+
+* **Z-Axis & Focus:** Please note that **A.L.I.G. does not command any Z-axis movement.** * You **must** manually set your laser focus and your Z-zero position prior to starting the job. 
+    * Ensure your laser is at the optimal height for your material, as the generated G-code only manages X, Y, and Q/S (power) parameters.
+    
 ---
 *Note: Ensure your machine's post-processor is configured to accept these standard commands before running the final file.*
