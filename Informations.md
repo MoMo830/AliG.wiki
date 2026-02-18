@@ -3,7 +3,7 @@
 This software is intended to be used on a CNC machine. I developped it as a desire to expand the capabilities of my Workbee/Queenbee based CNC. 
 
 <p align="center">
-  <img src="images/AMC.jpg" alt="AMC" width="50%">
+  <img src="https://raw.githubusercontent.com/wiki/MoMo830/AliG/Ressources/AMC.jpg" alt="AMC" width="50%">
 </p>
 
 * **Workflow Efficiency:** I used to work with **Auggie**, which is a functional solution, but I found it difficult to constantly switch **back and forth** between it and Mach4. A.L.I.G. allows for a more streamlined workflow within a single ecosystem.
