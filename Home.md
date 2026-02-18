@@ -14,7 +14,7 @@ Welcome to the official documentation for the ALIG Project. This wiki provides t
 
 
 ### 3. Technical Reference
-* * [G-Code Export](Gcode-Export) - Trajectory logic and command reference.
+* [G-Code Export](Gcode-Export) - Trajectory logic and command reference.
 <!-- 
 * [G-Code Parser](G-Code-Parser) - Supported G-Code commands and simulation fidelity.
 * [Project Assets](Assets-Management) - Understanding how thumbnails and logs are stored.
