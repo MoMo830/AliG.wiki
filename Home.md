@@ -20,8 +20,9 @@ Welcome to the official documentation for the ALIG Project. This wiki provides t
 * [Project Assets](Assets-Management) - Understanding how thumbnails and logs are stored.
 -->
 ### 4. Community & Support
-<!-- 
-* [Localization (i18n)](Localization) - How to switch languages or contribute translations.-->
+
+* [Informations](Informations) - My personal setting. 
+<!-- * [Localization (i18n)](Localization) - How to switch languages or contribute translations. -->
 * [Troubleshooting](Troubleshooting) - Common issues and Mach4 integration tips. 
 
 ---
