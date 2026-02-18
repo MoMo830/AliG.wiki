@@ -18,10 +18,11 @@ Welcome to the official documentation for the ALIG Project. This wiki provides t
 <!-- 
 * [G-Code Parser](G-Code-Parser) - Supported G-Code commands and simulation fidelity.
 * [Project Assets](Assets-Management) - Understanding how thumbnails and logs are stored.
-
-### 4. Community & Support
-* [Localization (i18n)](Localization) - How to switch languages or contribute translations.
-* [Troubleshooting](Troubleshooting) - Common issues and Mach4 integration tips. 
 -->
+### 4. Community & Support
+<!-- 
+* [Localization (i18n)](Localization) - How to switch languages or contribute translations.-->
+* [Troubleshooting](Troubleshooting) - Common issues and Mach4 integration tips. 
+
 ---
 *Document version: 0.9782b*
