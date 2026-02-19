@@ -4,6 +4,9 @@ Welcome to the official documentation for the ALIG Project. This wiki provides t
 
 ## Table of Contents
 
+### 0. Safety & disclaimer
+* [Safety & Disclaimer](Disclaimer) - Important operational and hardware safety information.
+
 ### 1. Getting Started
 * [Installation & Setup](Installation) - Requirements and standalone execution.
 <!-- * [UI Navigation](User-Interface) - Overview of the Dashboard and Workflow.-->
